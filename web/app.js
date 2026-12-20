@@ -115,7 +115,8 @@
         const especial = esp && esp.numero === t.numero && Number(esp.serie) === Number(t.serie) && Number(esp.fraccion) === Number(t.fraccion);
         const total = premio + (especial ? esp.premio / 100 : 0);
         b.checks[key] = {
-          estado: total > 0 ? 'premio' : 'nada', final: true, fecha: s.fecha_sorteo.slice(0, 10), nombre: (s.nombre || '').trim(),
+          // El sorteo dura horas (Navidad): se vuelve a comprobar hasta el día siguiente
+          estado: total > 0 ? 'premio' : 'nada', final: s.fecha_sorteo.slice(0, 10) < hoy(), fecha: s.fecha_sorteo.slice(0, 10), nombre: (s.nombre || '').trim(),
           r: { total, lineas: [{ texto: especial ? 'Premio especial (fracción y serie)' : 'Premio por décimo', premio: total, veces: 1 }] },
           comb: s.primerPremio?.decimo ? `1º ${s.primerPremio.decimo}${s.segundoPremio?.decimo ? ' · 2º ' + s.segundoPremio.decimo : ''}` : '',
         };
