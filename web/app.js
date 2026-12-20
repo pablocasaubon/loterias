@@ -39,6 +39,12 @@
   const cargar = () => JSON.parse(localStorage.getItem('boletos') || '[]');
   const guardar = (b) => localStorage.setItem('boletos', JSON.stringify(b));
   let boletos = cargar();
+  // Recalcula las fechas de sorteo de los boletos ya guardados (por si cambia el calendario de un juego)
+  for (const b of boletos) {
+    if (b.t.kind !== 'selae' || !b.t.fechas) continue;
+    b.t.fechas = L.fechasSorteo(b.t.game, b.t.fecha, b.t.semanas);
+    for (const k of Object.keys(b.checks)) if (/^\d{4}-/.test(k) && !b.t.fechas.includes(k)) delete b.checks[k];
+  }
 
   function anadir(t, raw) {
     const clave = raw || JSON.stringify(t);

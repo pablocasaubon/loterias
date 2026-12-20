@@ -32,6 +32,8 @@ test('QR Bonoloto y Nacional (ejemplos del formato)', () => {
   assert.equal(b.reintegro, 3);
   assert.equal(b.fechas.length, 10);
   assert.equal(b.fechas[1], '2023-12-02');
+  // Abono de Bonoloto de una semana: de lunes a domingo
+  assert.deepEqual(L.fechasSorteo('BONO', '2026-12-14', 7).slice(-2), ['2026-12-19', '2026-12-20']);
   const n = L.parseSelaeQR('A=123;P=5;S=10222DIC19:1;N=40008;F=1;SE=2');
   assert.equal(n.game, 'LNAC');
   assert.equal(n.numero, '40008');

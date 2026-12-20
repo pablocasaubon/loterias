@@ -9,7 +9,7 @@
   // Juegos de Loterías y Apuestas del Estado
   const GAMES = {
     LAPR: { nombre: 'La Primitiva', dias: [1, 4, 6], main: 6, special: 0 },
-    BONO: { nombre: 'Bonoloto', dias: [1, 2, 3, 4, 5, 6], main: 6, special: 0 },
+    BONO: { nombre: 'Bonoloto', dias: [0, 1, 2, 3, 4, 5, 6], main: 6, special: 0 },
     EMIL: { nombre: 'Euromillones', dias: [2, 5], main: 5, special: 2 },
     ELGR: { nombre: 'El Gordo de la Primitiva', dias: [0], main: 5, special: 1 },
     EDMS: { nombre: 'EuroDreams', dias: [1, 4], main: 6, special: 1 },
