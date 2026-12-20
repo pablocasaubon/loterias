@@ -1,0 +1,108 @@
+[
+ {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-20",
+  "sorteo": 1,
+  "numero": "09",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Super 11",
+  "fecha": "2026-12-20",
+  "sorteo": 1,
+  "numero": "01,04,10,12,15,17,18,30,33,37,40,49,53,66,67,69,70,74,75,84",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-20",
+  "sorteo": 1,
+  "numero": "766",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Mi Día",
+  "fecha": "2026-12-19",
+  "sorteo": null,
+  "numero": "17 JUL 2025 06",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Sueldazo Fin de Semana",
+  "fecha": "2026-12-19",
+  "sorteo": null,
+  "numero": "78222",
+  "serie": "026",
+  "adicionales": [
+   {
+    "numero": "05958",
+    "serie": "017"
+   },
+   {
+    "numero": "41751",
+    "serie": "043"
+   },
+   {
+    "numero": "64005",
+    "serie": "046"
+   },
+   {
+    "numero": "65747",
+    "serie": "015"
+   }
+  ]
+ },
+ {
+  "tipo": "Cuponazo",
+  "fecha": "2026-12-18",
+  "sorteo": null,
+  "numero": "34930",
+  "serie": "034",
+  "adicionales": []
+ },
+ {
+  "tipo": "Eurojackpot",
+  "fecha": "2026-12-18",
+  "sorteo": null,
+  "numero": "02,17,26,40,46",
+  "serie": "04,06",
+  "adicionales": []
+ },
+ {
+  "tipo": "Cupón Diario",
+  "fecha": "2026-12-17",
+  "sorteo": null,
+  "numero": "49867",
+  "serie": "019",
+  "adicionales": []
+ },
+ {
+  "tipo": "Sueldazo Fin de Semana",
+  "fecha": "2026-12-13",
+  "sorteo": null,
+  "numero": "59305",
+  "serie": "032",
+  "adicionales": [
+   {
+    "numero": "20592",
+    "serie": "014"
+   },
+   {
+    "numero": "58630",
+    "serie": "005"
+   },
+   {
+    "numero": "84452",
+    "serie": "026"
+   },
+   {
+    "numero": "91892",
+    "serie": "022"
+   }
+  ]
+ }
+]

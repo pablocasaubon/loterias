@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mis Loterías</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mis Loterías</h1>
+    <button id="btn-actualizar" class="icono" aria-label="Actualizar">⟳</button>
+  </header>
+  <p id="estado" class="estado"></p>
+
+  <nav class="pestanas">
+    <button data-tab="boletos" class="activa">Mis boletos</button>
+    <button data-tab="resultados">Resultados</button>
+  </nav>
+
+  <main>
+    <section id="tab-boletos">
+      <div class="acciones">
+        <button id="btn-escanear" class="grande">📷 Escanear QR o código</button>
+        <button id="btn-foto" class="grande secundario">🖼️ Desde una foto</button>
+        <button id="btn-manual" class="enlace">Meter un cupón o décimo a mano</button>
+      </div>
+      <div id="lista"></div>
+    </section>
+
+    <section id="tab-resultados" hidden>
+      <div id="resultados"></div>
+    </section>
+  </main>
+
+  <dialog id="dlg-manual">
+    <form method="dialog" id="form-manual">
+      <h2>Meter a mano</h2>
+      <label>Tipo
+        <select name="tipo">
+          <option value="once">Cupón de la ONCE</option>
+          <option value="decimo">Décimo de Lotería Nacional</option>
+        </select>
+      </label>
+      <label>Número (5 cifras) <input name="numero" inputmode="numeric" pattern="\d{5}" maxlength="5" required></label>
+      <label>Serie <input name="serie" inputmode="numeric" maxlength="3"></label>
+      <label>Fecha del sorteo <input name="fecha" type="date" required></label>
+      <div class="fila">
+        <button value="cancelar" formnovalidate class="secundario">Cancelar</button>
+        <button value="ok">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
