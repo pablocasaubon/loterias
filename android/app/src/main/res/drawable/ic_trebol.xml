@@ -1,7 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Boleto con un QR sencillo -->
+<!-- Trébol de cuatro hojas: una hoja en forma de corazón, girada cuatro veces -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#FFFFFF" android:pathData="M30,34h48a4,4 0,0 1,4 4v8a6,6 0,0 0,0 12v8a4,4 0,0 1,-4 4H30a4,4 0,0 1,-4 -4v-8a6,6 0,0 0,0 -12v-8a4,4 0,0 1,4 -4z" />
-    <path android:fillColor="#7C3AED" android:pathData="M38,42h10v10h-10zM60,42h10v10h-10zM38,56h10v10h-10zM60,58h4v4h-4zM66,62h4v4h-4zM52,46h4v4h-4zM52,60h4v6h-4z" />
+    <path android:strokeColor="#14532D" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M54,56 Q60,72 72,82" />
+    <group android:pivotX="54" android:pivotY="54" android:rotation="0">
+        <path android:fillColor="#4ADE80" android:strokeColor="#15803D" android:strokeWidth="1.5"
+            android:pathData="M54,53 C48,47 39,42 39,34 C39,28.5 43,25.5 47,25.5 C50,25.5 53,27.5 54,30.5 C55,27.5 58,25.5 61,25.5 C65,25.5 69,28.5 69,34 C69,42 60,47 54,53 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="90">
+        <path android:fillColor="#4ADE80" android:strokeColor="#15803D" android:strokeWidth="1.5"
+            android:pathData="M54,53 C48,47 39,42 39,34 C39,28.5 43,25.5 47,25.5 C50,25.5 53,27.5 54,30.5 C55,27.5 58,25.5 61,25.5 C65,25.5 69,28.5 69,34 C69,42 60,47 54,53 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="180">
+        <path android:fillColor="#4ADE80" android:strokeColor="#15803D" android:strokeWidth="1.5"
+            android:pathData="M54,53 C48,47 39,42 39,34 C39,28.5 43,25.5 47,25.5 C50,25.5 53,27.5 54,30.5 C55,27.5 58,25.5 61,25.5 C65,25.5 69,28.5 69,34 C69,42 60,47 54,53 Z" />
+    </group>
+    <group android:pivotX="54" android:pivotY="54" android:rotation="270">
+        <path android:fillColor="#4ADE80" android:strokeColor="#15803D" android:strokeWidth="1.5"
+            android:pathData="M54,53 C48,47 39,42 39,34 C39,28.5 43,25.5 47,25.5 C50,25.5 53,27.5 54,30.5 C55,27.5 58,25.5 61,25.5 C65,25.5 69,28.5 69,34 C69,42 60,47 54,53 Z" />
+    </group>
+    <path android:fillColor="#FDE047" android:pathData="M54,49.5 a4.5,4.5 0 1,0 0.01,0 Z" />
 </vector>

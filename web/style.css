@@ -31,6 +31,8 @@ h2 { font-size: 19px; margin: 0 0 10px; }
 .bombo .b2 { animation-delay: .12s; background: radial-gradient(circle at 32% 28%, #fff 0, #8ee5b8 45%, #8ee5b8 100%); }
 .bombo .b3 { animation-delay: .24s; background: radial-gradient(circle at 32% 28%, #fff 0, #ffb3c7 45%, #ffb3c7 100%); }
 .bombo .b4 { animation-delay: .36s; background: radial-gradient(circle at 32% 28%, #fff 0, #9cc8ff 45%, #9cc8ff 100%); }
+.trebol { width: 150px; height: 150px; margin-bottom: 18px; filter: drop-shadow(0 8px 16px rgba(0,0,0,.3)); animation: gira .9s cubic-bezier(.3,1.5,.5,1) both; }
+@keyframes gira { from { transform: rotate(-200deg) scale(.2); opacity: 0; } to { transform: none; opacity: 1; } }
 .bienvenida-titulo { font-size: 34px; font-weight: 800; margin-top: 14px; }
 .bienvenida-sub { font-size: 18px; opacity: .9; }
 @keyframes cae { from { transform: translateY(-120px) scale(.6); opacity: 0; } to { transform: none; opacity: 1; } }
