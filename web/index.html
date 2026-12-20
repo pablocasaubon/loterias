@@ -7,11 +7,22 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Mis Loterías</h1>
-    <button id="btn-actualizar" class="icono" aria-label="Actualizar">⟳</button>
+  <div id="bienvenida" aria-hidden="true">
+    <div class="bombo"><span class="b1">7</span><span class="b2">13</span><span class="b3">21</span><span class="b4">42</span></div>
+    <div class="bienvenida-titulo">Mis Loterías</div>
+    <div class="bienvenida-sub">¡Que la suerte te acompañe! 🍀</div>
+  </div>
+  <header class="portada">
+    <div class="portada-fila">
+      <div>
+        <h1>🍀 Mis Loterías</h1>
+        <p class="lema">Escanea, comprueba y… ¡a cruzar los dedos!</p>
+      </div>
+      <button id="btn-actualizar" class="icono" aria-label="Actualizar">⟳</button>
+    </div>
+    <div class="bolitas" aria-hidden="true"><span>08</span><span>13</span><span>27</span><span>36</span><span>45</span><span class="estrella">★</span></div>
+    <p id="estado" class="estado"></p>
   </header>
-  <p id="estado" class="estado"></p>
 
   <nav class="pestanas">
     <button data-tab="boletos" class="activa">Mis boletos</button>

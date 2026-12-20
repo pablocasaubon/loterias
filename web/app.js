@@ -102,7 +102,9 @@
           if (!s) { b.checks[f] = { estado: 'pendiente', texto: 'Aún sin resultado' }; continue; }
           if (!s.escrutinio?.length) { b.checks[f] = { estado: 'pendiente', texto: 'Premios aún sin publicar', comb: s.combinacion }; continue; }
           const r = L.comprobarSelae(t, s);
-          b.checks[f] = { estado: r.ganador ? 'premio' : 'nada', final: !r.pendienteImporte, r, comb: s.combinacion };
+          // Códigos ganadores de El Millón (Euromillones) y del Joker (Primitiva)
+          const extra = [s.millon?.combinacion && `El Millón: ${s.millon.combinacion}`, t.game === 'LAPR' && s.joker?.combinacion && `Joker: ${s.joker.combinacion}`].filter(Boolean).join(' · ');
+          b.checks[f] = { estado: r.ganador ? 'premio' : 'nada', final: !r.pendienteImporte, r, comb: s.combinacion, extra };
         }
       } else if (t.game === 'LNAC') {
         const key = t.fecha || `sorteo ${t.sorteo}`;
@@ -187,6 +189,7 @@
         ${bolas(t, t.kind === 'selae' && t.game !== 'LNAC' ? ultimaComb : null)}
         ${checks.map(([k, c]) => `<div class="sorteo"><div class="linea"><span>${esc(c.nombre || (k === '_' ? '' : /^\d{4}-/.test(k) ? fechaBonita(k) : (c.fecha ? fechaBonita(c.fecha) : k)))}</span>${chip(c)}</div>
           ${c.comb ? `<div class="detalle">Resultado: ${esc(c.comb)}</div>` : ''}
+          ${c.extra ? `<div class="detalle">${esc(c.extra)}</div>` : ''}
           ${c.texto ? `<div class="detalle">${esc(c.texto)}</div>` : ''}
           ${c.estado === 'premio' ? c.r.lineas.map((l) => `<div class="detalle">${esc(l.texto)}: ${esc(l.tipo || '')} ${l.veces > 1 ? '×' + l.veces : ''} ${l.premio ? euros(l.premio * l.veces) : '(importe por confirmar)'}</div>`).join('') : ''}
           ${c.r?.orientativo && c.estado === 'premio' ? '<div class="detalle">Importe orientativo: no se pudo leer la tabla de premios de la ONCE.</div>' : ''}
