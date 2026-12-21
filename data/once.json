@@ -16,6 +16,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-21",
+  "sorteo": 3,
+  "numero": "15",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Super 11",
   "fecha": "2026-12-21",
   "sorteo": 1,
@@ -32,6 +40,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Super 11",
+  "fecha": "2026-12-21",
+  "sorteo": 3,
+  "numero": "01,06,09,11,13,22,26,27,30,32,38,40,47,48,51,59,64,65,72,82",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Triplex de la ONCE",
   "fecha": "2026-12-21",
   "sorteo": 1,
@@ -44,6 +60,14 @@
   "fecha": "2026-12-21",
   "sorteo": 2,
   "numero": "313",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-21",
+  "sorteo": 3,
+  "numero": "081",
   "serie": "",
   "adicionales": []
  },
