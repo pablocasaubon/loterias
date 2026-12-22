@@ -1,5 +1,29 @@
 [
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-22",
+  "sorteo": 1,
+  "numero": "03",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Super 11",
+  "fecha": "2026-12-22",
+  "sorteo": 1,
+  "numero": "05,09,13,14,15,17,19,25,28,31,34,43,56,70,72,73,77,82,83,84",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-22",
+  "sorteo": 1,
+  "numero": "153",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Cupón Diario",
   "fecha": "2026-12-21",
   "sorteo": null,
