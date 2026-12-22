@@ -1,5 +1,13 @@
 [
  {
+  "tipo": "Cupón Diario",
+  "fecha": "2026-12-22",
+  "sorteo": null,
+  "numero": "69828",
+  "serie": "034",
+  "adicionales": []
+ },
+ {
   "tipo": "Dupla de la ONCE",
   "fecha": "2026-12-22",
   "sorteo": 1,
@@ -32,11 +40,27 @@
   "adicionales": []
  },
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-22",
+  "sorteo": 5,
+  "numero": "08",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Eurojackpot",
   "fecha": "2026-12-22",
   "sorteo": null,
   "numero": "03,17,19,34,43",
   "serie": "09,12",
+  "adicionales": []
+ },
+ {
+  "tipo": "Mi Día",
+  "fecha": "2026-12-22",
+  "sorteo": null,
+  "numero": "23 JUN 1946 10",
+  "serie": "",
   "adicionales": []
  },
  {
@@ -72,6 +96,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Super 11",
+  "fecha": "2026-12-22",
+  "sorteo": 5,
+  "numero": "09,10,12,16,19,20,23,24,26,36,43,52,54,57,58,65,71,75,81,84",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Triplex de la ONCE",
   "fecha": "2026-12-22",
   "sorteo": 1,
@@ -100,6 +132,14 @@
   "fecha": "2026-12-22",
   "sorteo": 4,
   "numero": "222",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-22",
+  "sorteo": 5,
+  "numero": "675",
   "serie": "",
   "adicionales": []
  },
