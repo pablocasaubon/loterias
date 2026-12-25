@@ -32,6 +32,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Eurojackpot",
+  "fecha": "2026-12-25",
+  "sorteo": null,
+  "numero": "08,29,34,44,49",
+  "serie": "02,06",
+  "adicionales": []
+ },
+ {
   "tipo": "Super 11",
   "fecha": "2026-12-25",
   "sorteo": 1,
