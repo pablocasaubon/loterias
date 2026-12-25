@@ -1,5 +1,13 @@
 [
  {
+  "tipo": "Cuponazo",
+  "fecha": "2026-12-25",
+  "sorteo": null,
+  "numero": "13538",
+  "serie": "094",
+  "adicionales": []
+ },
+ {
   "tipo": "Dupla de la ONCE",
   "fecha": "2026-12-25",
   "sorteo": 1,
@@ -32,11 +40,27 @@
   "adicionales": []
  },
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-25",
+  "sorteo": 5,
+  "numero": "12",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Eurojackpot",
   "fecha": "2026-12-25",
   "sorteo": null,
   "numero": "08,29,34,44,49",
   "serie": "02,06",
+  "adicionales": []
+ },
+ {
+  "tipo": "Mi Día",
+  "fecha": "2026-12-25",
+  "sorteo": null,
+  "numero": "07 OCT 1950 08",
+  "serie": "",
   "adicionales": []
  },
  {
@@ -72,6 +96,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Super 11",
+  "fecha": "2026-12-25",
+  "sorteo": 5,
+  "numero": "06,09,13,26,27,43,44,45,49,50,55,56,57,62,68,73,75,77,80,81",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Triplex de la ONCE",
   "fecha": "2026-12-25",
   "sorteo": 1,
@@ -100,6 +132,14 @@
   "fecha": "2026-12-25",
   "sorteo": 4,
   "numero": "439",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-25",
+  "sorteo": 5,
+  "numero": "368",
   "serie": "",
   "adicionales": []
  },
