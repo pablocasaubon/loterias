@@ -32,6 +32,47 @@
   "adicionales": []
  },
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-26",
+  "sorteo": 5,
+  "numero": "02",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Mi Día",
+  "fecha": "2026-12-26",
+  "sorteo": null,
+  "numero": "05 NOV 2012 05",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Sueldazo Fin de Semana",
+  "fecha": "2026-12-26",
+  "sorteo": null,
+  "numero": "26636",
+  "serie": "027",
+  "adicionales": [
+   {
+    "numero": "03708",
+    "serie": "036"
+   },
+   {
+    "numero": "19781",
+    "serie": "016"
+   },
+   {
+    "numero": "23800",
+    "serie": "002"
+   },
+   {
+    "numero": "67545",
+    "serie": "013"
+   }
+  ]
+ },
+ {
   "tipo": "Super 11",
   "fecha": "2026-12-26",
   "sorteo": 1,
@@ -64,6 +105,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Super 11",
+  "fecha": "2026-12-26",
+  "sorteo": 5,
+  "numero": "03,14,15,17,23,26,28,30,37,38,41,50,55,56,63,64,70,80,81,84",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Triplex de la ONCE",
   "fecha": "2026-12-26",
   "sorteo": 1,
@@ -92,6 +141,14 @@
   "fecha": "2026-12-26",
   "sorteo": 4,
   "numero": "425",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-26",
+  "sorteo": 5,
+  "numero": "902",
   "serie": "",
   "adicionales": []
  },
