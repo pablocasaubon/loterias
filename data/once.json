@@ -1,5 +1,29 @@
 [
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-26",
+  "sorteo": 1,
+  "numero": "10",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Super 11",
+  "fecha": "2026-12-26",
+  "sorteo": 1,
+  "numero": "08,18,22,23,33,39,40,41,43,44,46,49,50,58,60,63,69,71,76,81",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-26",
+  "sorteo": 1,
+  "numero": "804",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Cuponazo",
   "fecha": "2026-12-25",
   "sorteo": null,
