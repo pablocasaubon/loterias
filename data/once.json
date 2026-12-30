@@ -1,5 +1,13 @@
 [
  {
+  "tipo": "Cupón Diario",
+  "fecha": "2026-12-30",
+  "sorteo": null,
+  "numero": "28958",
+  "serie": "049",
+  "adicionales": []
+ },
+ {
   "tipo": "Dupla de la ONCE",
   "fecha": "2026-12-30",
   "sorteo": 1,
@@ -28,6 +36,22 @@
   "fecha": "2026-12-30",
   "sorteo": 4,
   "numero": "01",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2026-12-30",
+  "sorteo": 5,
+  "numero": "09",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Mi Día",
+  "fecha": "2026-12-30",
+  "sorteo": null,
+  "numero": "19 NOV 1954 03",
   "serie": "",
   "adicionales": []
  },
@@ -64,6 +88,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Super 11",
+  "fecha": "2026-12-30",
+  "sorteo": 5,
+  "numero": "07,17,20,30,35,37,43,46,50,55,56,62,65,66,67,70,71,74,80,85",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Triplex de la ONCE",
   "fecha": "2026-12-30",
   "sorteo": 1,
@@ -92,6 +124,14 @@
   "fecha": "2026-12-30",
   "sorteo": 4,
   "numero": "966",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2026-12-30",
+  "sorteo": 5,
+  "numero": "228",
   "serie": "",
   "adicionales": []
  },
