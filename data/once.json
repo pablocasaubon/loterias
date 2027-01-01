@@ -1,9 +1,25 @@
 [
  {
+  "tipo": "Cupón Extra de Navidad",
+  "fecha": "2027-01-01",
+  "sorteo": null,
+  "numero": "98577",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Dupla de la ONCE",
   "fecha": "2027-01-01",
   "sorteo": 1,
   "numero": "10",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2027-01-01",
+  "sorteo": 2,
+  "numero": "03",
   "serie": "",
   "adicionales": []
  },
@@ -16,10 +32,26 @@
   "adicionales": []
  },
  {
+  "tipo": "Super 11",
+  "fecha": "2027-01-01",
+  "sorteo": 2,
+  "numero": "05,18,30,31,43,44,47,48,51,55,58,59,61,64,65,74,75,80,81,84",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Triplex de la ONCE",
   "fecha": "2027-01-01",
   "sorteo": 1,
   "numero": "923",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2027-01-01",
+  "sorteo": 2,
+  "numero": "760",
   "serie": "",
   "adicionales": []
  },
