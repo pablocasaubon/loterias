@@ -32,6 +32,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2027-01-01",
+  "sorteo": 4,
+  "numero": "04",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Super 11",
   "fecha": "2027-01-01",
   "sorteo": 1,
@@ -56,6 +64,14 @@
   "adicionales": []
  },
  {
+  "tipo": "Super 11",
+  "fecha": "2027-01-01",
+  "sorteo": 4,
+  "numero": "03,09,12,13,18,19,32,33,36,42,43,50,53,64,66,71,76,79,81,84",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Triplex de la ONCE",
   "fecha": "2027-01-01",
   "sorteo": 1,
@@ -76,6 +92,14 @@
   "fecha": "2027-01-01",
   "sorteo": 3,
   "numero": "144",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2027-01-01",
+  "sorteo": 4,
+  "numero": "488",
   "serie": "",
   "adicionales": []
  },
