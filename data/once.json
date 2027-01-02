@@ -1,5 +1,29 @@
 [
  {
+  "tipo": "Dupla de la ONCE",
+  "fecha": "2027-01-02",
+  "sorteo": 1,
+  "numero": "06",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Super 11",
+  "fecha": "2027-01-02",
+  "sorteo": 1,
+  "numero": "03,10,18,19,22,28,32,34,35,42,43,50,58,60,61,65,67,76,78,79",
+  "serie": "",
+  "adicionales": []
+ },
+ {
+  "tipo": "Triplex de la ONCE",
+  "fecha": "2027-01-02",
+  "sorteo": 1,
+  "numero": "940",
+  "serie": "",
+  "adicionales": []
+ },
+ {
   "tipo": "Cupón Extra de Navidad",
   "fecha": "2027-01-01",
   "sorteo": null,
